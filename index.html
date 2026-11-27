@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#171c20">
+<meta name="apple-mobile-web-app-title" content="Campus Bus">
+<meta name="description" content="Bus departures from Lewis & Clark College into Portland.">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icons/bus-192.png">
+<link rel="apple-touch-icon" href="./icons/bus-180.png">
+<link rel="stylesheet" href="./style.css">
+<title>Campus Bus | Lewis &amp; Clark to Portland</title>
+</head>
+<body>
+<header class="mast">
+  <div class="wrap brand">
+    <img src="./icons/bus-192.png" alt="" width="36" height="36">
+    <span>Campus Bus</span>
+    <time id="clock"></time>
+  </div>
+</header>
+<main class="wrap">
+  <div class="intro">
+    <p class="route">Lewis &amp; Clark to Portland</p>
+    <h1>Bus departures</h1>
+  </div>
+  <nav class="tabs" aria-label="Bus service">
+    <button type="button" data-agency="all" aria-pressed="true">All buses</button>
+    <button type="button" data-agency="trimet" aria-pressed="false">TriMet 35T</button>
+    <button type="button" data-agency="otter" aria-pressed="false">OtterBus</button>
+  </nav>
+  <section class="filters" aria-label="Trip filters">
+    <label class="destination">Destination
+      <select id="destination">
+        <option value="downtown">Downtown / Portland State</option>
+        <option value="waterfront">South Waterfront</option>
+        <option value="rose">Rose Quarter</option>
+        <option value="sellwood">Sellwood</option>
+        <option value="tacoma">Tacoma MAX Park &amp; Ride</option>
+        <option value="fred">Fred Meyer</option>
+        <option value="barbur">Barbur Transit Center</option>
+      </select>
+    </label>
+    <label>Departure time
+      <select id="departure"><option value="0">Now</option></select>
+    </label>
+    <label>Walk time
+      <select id="walk"><option value="0">None</option><option value="5">5 min</option><option value="10">10 min</option><option value="15">15 min</option><option value="20">20 min</option><option value="30">30 min</option></select>
+    </label>
+  </section>
+  <section class="board" aria-labelledby="board-heading">
+    <header class="board-head">
+      <h2 id="board-heading">Next departures</h2>
+      <p id="status" role="status">Loading schedules…</p>
+    </header>
+    <ol id="departures"></ol>
+  </section>
+  <section class="sources" aria-labelledby="live-heading">
+    <h2 id="live-heading">Live status</h2>
+    <a href="https://trimet.org/home/stop/5797" target="_blank" rel="noopener">TriMet arrivals · Law School stop 5797</a>
+    <a href="https://www.lclark.edu/offices/transportation_and_parking/shuttle/" target="_blank" rel="noopener">OtterBus tracker and alerts · Lewis &amp; Clark</a>
+    <div class="schedule-links">
+      <a href="https://www.trimet.org/schedules/r035.htm" target="_blank" rel="noopener">TriMet schedule</a>
+      <a href="https://www.lclark.edu/live/files/38299-otterbus-2026-27-timetablespdf" target="_blank" rel="noopener">Shuttle timetable</a>
+    </div>
+  </section>
+</main>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

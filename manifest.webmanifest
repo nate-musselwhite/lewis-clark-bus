@@ -1,0 +1,15 @@
+{
+  "id":"./",
+  "name":"Campus Bus · Lewis & Clark",
+  "short_name":"Campus Bus",
+  "description":"Lewis & Clark to Portland bus departures",
+  "start_url":"./",
+  "scope":"./",
+  "display":"standalone",
+  "background_color":"#171c20",
+  "theme_color":"#171c20",
+  "icons":[
+    {"src":"./icons/bus-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"./icons/bus-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
